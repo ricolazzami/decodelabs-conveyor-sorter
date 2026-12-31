@@ -1,4 +1,4 @@
-# Project 4 — PLC-Based Conveyor Sorting System
+PLC-Based Conveyor Sorting System
 
 **Three lanes, two pneumatic pushers, and an E-Stop the PLC is not allowed to argue with.**
 
